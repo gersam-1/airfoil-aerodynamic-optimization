@@ -65,7 +65,7 @@ Flow conditions: [TBD: velocity, angle of attack, solver type]
 
 ![Force convergence](results/cfd_force_convergence.png)
 ![Top surface pressure](results/cfd_pressure_top.png)
-![Bottom surface pressure](results/cfd_pressure_bottom.png)
+[![Bottom surface pressure](results/cfd_pressure_bottom.png)](results/cfd_pressure_bottom.png)
 
 ## Limitations
 - Max Cl for every airfoil occurs at 10° (end of the sweep), so stall is not captured
