@@ -50,7 +50,7 @@ Run from the folder containing the `.dat` files, since the script loads them by 
 
 **Best airfoil: NACA 4412** (highest Cl and highest L/D). Cambered airfoils (2412, 4412) clearly outperform symmetric ones (0009, 0012).
 
-![Cl vs Alpha](results/airfoil_optimization_results.png)
+[![Cl vs Alpha](results/airfoil_optimization_results.png)](results/airfoil_optimization_results.png)
 
 ### CFD (SimScale, NACA 4412 wing)
 Flow conditions: [TBD: velocity, angle of attack, solver type]
